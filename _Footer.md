@@ -1,0 +1,1 @@
+Klover is a solo project, made by [AnRomanianGuy](https://github.com/AnRomanianGuy) with AI assistance. Not affiliated with Kavita. [Report an issue](https://github.com/AnRomanianGuy/Klover-Kavita-Android/issues).
